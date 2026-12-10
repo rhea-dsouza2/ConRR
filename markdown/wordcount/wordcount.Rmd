@@ -1,0 +1,45 @@
+---
+title: "Demonstration of acronyms in R Markdown"
+author: "Simon White"
+date: "Version 2026"
+output:
+  bookdown::html_document2:
+    pandoc_args: !expr acronymsdown::add_filter()
+  bookdown::word_document2:
+acronyms:
+  keys:
+    - shortname: Rmd
+      longname: RMarkdown
+    - shortname: YAML
+      longname: YAML Ain't Markup Language
+---
+
+
+
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+
+```
+
+## Abstract
+
+## Introduction
+
+
+We are learning how to use advanced features of \acr{Rmd}.
+
+
+
+## Discussion
+
+We have learnt something about \acr{Rmd}.
+
+
+```{r}
+librarian::shelf(benmarwick/wordcountaddin)
+word_count()
+```
+
+
+
